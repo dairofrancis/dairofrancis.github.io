@@ -662,6 +662,15 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .fade-up { animation: none; opacity: 1; }
 }
+:root{--muted:#a59f94}
+.portrait{position:absolute;right:6%;top:50%;transform:translateY(-50%);width:min(37vw,470px);height:auto;box-shadow:12px 12px 0 #080807,13px 13px 0 var(--gold)}
+.hero-desc,.project-company,.about-text p,.exp-bullets li{color:#bdb6aa}
+.projects-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.project-card{cursor:auto}.project-title{font-size:25px}.project-role,.cat-tag,.project-year,.project-link{font-size:10px;opacity:1}.project-link{padding:8px 0;margin-right:12px;color:var(--gold)}
+.still{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:12px 0 18px}
+@media(min-width:901px){#hero{padding-right:47%}.hero-name{font-size:clamp(68px,9vw,112px)}}
+@media(max-width:900px){.portrait{position:static;transform:none;width:min(50vw,240px);margin:0 0 38px}.hero-line{display:none}#hero{min-height:auto}.hero-desc,.hero-title{margin-bottom:24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.fade-up{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -680,12 +689,12 @@ footer {
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-grain"></div>
+  <img class="portrait" width="832" height="1040" src="francis.jpg" alt="Dairo Francis"><div class="hero-grain"></div>
   <div class="hero-line fade-up"></div>
   <p class="hero-eyebrow fade-up">Film Editor · Colourist · Cinematographer · Nigeria</p>
   <h1 class="hero-name fade-up">Dairo<br><em>Francis</em></h1>
-  <p class="hero-title fade-up">Nine years of stories. Every frame intentional.</p>
-  <p class="hero-desc fade-up">Chief Editor at Mount Zion Film Productions. Blackmagic Design certified colourist. Fine Arts graduate. I work at the intersection of technical post-production mastery and painterly visual instinct.</p>
+  <p class="hero-title fade-up">Film, television and motorsport.</p>
+  <p class="hero-desc fade-up">I’m a film and video editor, colourist and AI VFX artist based in Ibadan, Nigeria. I edit for DailyFuelUp and work with filmmakers and creative teams around the world.</p>
   <div class="hero-cta fade-up">
     <a href="#projects" class="btn-primary">View My Work</a>
     <a href="https://dairofrancis.my.canva.site/dairofrancis-portfolio" target="_blank" class="btn-ghost">Portfolio Site</a>
@@ -708,7 +717,7 @@ footer {
     <div class="stat-label">Feature Films</div>
   </div>
   <div class="stat-item">
-    <div class="stat-num">3</div>
+    <div class="stat-num">6</div>
     <div class="stat-label">Certifications</div>
   </div>
   <div class="stat-item">
@@ -724,12 +733,11 @@ footer {
   <div class="about-grid">
     <div class="about-text">
       <p>I am a film editor, colourist, and cinematographer based in Ibadan, Nigeria, with over <b>nine years of professional post-production experience</b> across feature films, TV series, short films, and digital content.</p>
-      <p>My background in <b>Fine Arts</b> informs everything — I don't approach colour grading as a technical correction, but as emotional painting. Every grade I apply is a deliberate choice about how a scene should feel.</p>
-      <p>As <b>Chief Editor at Mount Zion Film Productions</b>, I oversee end-to-end post-production pipelines and lead a team of editors across one of Nigeria's most prolific faith-based film studios. I have also worked with production companies in the United Kingdom and the United States.</p>
-      <p>I am a <b>Blackmagic Design certified DaVinci Resolve user</b> and hold an AI Filmmaking certification — I work at the frontier of the craft while staying grounded in the fundamentals that make stories move people.</p>
-    </div>
+      <p>I studied Fine Arts at Obafemi Awolowo University. Painting taught me to notice where the eye goes first. I ask the same question when I grade a scene.</p>
+<p>As <b>Chief Editor at Mount Zion Film Productions</b>, I led a team of editors across features and series. I still work with the studio on freelance edits and quality control, and teach editing and colour grading at Mount Zion Film Academy.</p>
+<p>My work takes me from the quiet pause before a line of dialogue to the split second that decides a race. I edit motorsport stories for DailyFuelUp and OnTheLimit, and wedding films for Wedding Weekenders.</p></div>
     <div class="skills-grid">
-      <div class="skill-row">
+      <div class="skill-row"><span class="skill-label">AI VFX</span><span class="skill-tools">Shot repair · Continuity fixes · Object replacement</span></div><div class="skill-row">
         <span class="skill-label">Editing</span>
         <span class="skill-tools">DaVinci Resolve (Expert) · Adobe Premiere Pro (Expert) · CapCut · After Effects</span>
       </div>
@@ -766,7 +774,7 @@ footer {
 
   <div style="max-width:1200px; margin:0 auto;">
     <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="sports">Motorsport</button><button class="filter-btn" data-filter="trailer">Trailers</button>
       <button class="filter-btn" data-filter="feature">Feature Films</button>
       <button class="filter-btn" data-filter="series">TV Series</button>
       <button class="filter-btn" data-filter="short">Short Films</button>
@@ -776,22 +784,139 @@ footer {
 
   <div class="projects-grid" style="max-width:1200px; margin:0 auto;" id="projectsGrid">
 
-    <!-- FEATURE FILMS -->
+    <div class="project-card" data-cat="feature">
+<span class="cat-tag">Feature</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Stormed</h3><p class="project-company">Mount Zion Film Productions</p>
+<span class="project-role">Chief Editor · Colourist · AI VFX Artist</span><br>
+<a class="project-link" href="https://youtu.be/vuCoPHVBVZM" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">When F1 Cars Disintegrate</h3><p class="project-company">DailyFuelUp</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/3JMb1qJ3d5k" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="series">
+<span class="cat-tag">TV Series</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Abejoye Season 10</h3><p class="project-company">Mount Zion Film Productions, Nigeria & Flaming Sword Ministry, Texas, USA</p>
+<span class="project-role">Colourist</span><br>
+<a class="project-link" href="https://youtu.be/4gA0DS0Lbbc" target="_blank" rel="noopener">Part 1 ↗</a> <a class="project-link" href="https://youtu.be/YrbNavlUEKk" target="_blank" rel="noopener">Part 2 ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">When MotoGP Riders Don’t Get Up</h3><p class="project-company">OnTheLimit</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/2hRdDHEgvU4" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="feature">
+<span class="cat-tag">Feature</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Labels</h3><p class="project-company">Mount Zion Film Productions</p>
+<span class="project-role">Chief Editor · Colourist</span><br>
+<a class="project-link" href="https://youtu.be/NLu_khJyva8" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="trailer">
+<span class="cat-tag">Trailers</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Abattoir Season 6</h3><p class="project-company">Mount Zion Film Productions</p>
+<span class="project-role">Trailer & teaser</span><br>
+<a class="project-link" href="https://youtu.be/2VAc4FvNOmc" target="_blank" rel="noopener">Trailer ↗</a> <a class="project-link" href="https://youtu.be/fsOde9GrFIo" target="_blank" rel="noopener">Teaser ↗</a>
+</div>
+<div class="project-card" data-cat="series">
+<span class="cat-tag">TV Series</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Rebuild (New Wine Season 2)</h3><p class="project-company">TKP Drama and Film Ministry, USA & Mount Zion Film Productions</p>
+<span class="project-role">Colourist</span><br>
+<a class="project-link" href="https://youtu.be/cIxrbwlRHqM" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">When F1 Drivers Get HUMILIATED at Their Home GP</h3><p class="project-company">DailyFuelUp</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/o6p6U674z4I" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="feature">
+<span class="cat-tag">Feature</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Mentor</h3><p class="project-company">Mount Zion Film Productions</p>
+<span class="project-role">Colourist</span><br>
+<a class="project-link" href="https://youtu.be/TYReGhghQR4" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">The Absolute Insanity of the Daytona 200</h3><p class="project-company">OnTheLimit</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/J_899eduz_A" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="feature">
+<span class="cat-tag">Feature</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">The New Guy (The Crew 2)</h3><p class="project-company">Mount Zion Film Productions</p>
+<span class="project-role">Editor · Colourist</span><br>
+<a class="project-link" href="https://youtu.be/Qj981jaqZ7Y" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">The Year Marc Marquez COMPLETED MotoGP</h3><p class="project-company">OnTheLimit</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/Xy8MNelRLNI" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="short">
+<span class="cat-tag">Short Film</span>
+<div class="project-year">2025 · Released 2026</div>
+<h3 class="project-title">Wishlist</h3><p class="project-company">The Rock Centre, Atlanta & Mount Zion Film Productions</p>
+<span class="project-role">Colourist</span><br>
+<a class="project-link" href="https://youtu.be/ZCmfS93uw9c" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">The 2027 Rules That Could Break MotoGP</h3><p class="project-company">OnTheLimit</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/RgLgLV4P37A" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Every MotoGP Team’s Most DESTRUCTIVE Crash</h3><p class="project-company">OnTheLimit</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/AZnEEzrguRo" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="sports">
+<span class="cat-tag">Motorsport</span>
+<div class="project-year">2026</div>
+<h3 class="project-title">Every MotoGP Rider’s Most Embarrassing Moment</h3><p class="project-company">OnTheLimit</p>
+<span class="project-role">Video Editor</span><br>
+<a class="project-link" href="https://youtu.be/1UTZXkj4ZFE" target="_blank" rel="noopener">Watch ↗</a>
+</div>
+<div class="project-card" data-cat="feature">
+<span class="cat-tag">Feature</span>
+<div class="project-year">Unreleased</div>
+<h3 class="project-title">Back to Eden 3</h3><p class="project-company">Mount Zion Film Productions</p>
+<span class="project-role">Chief Editor · Colourist</span><br>
+
+</div>
     <div class="project-card" data-cat="feature">
       <span class="cat-tag">Feature</span>
       <div class="project-year">2026</div>
       <h3 class="project-title">Back to Eden 2</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
-      <span class="project-role">Chief Editor & Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Back+to+Eden+2+Mount+Zion" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Chief Editor & Colourist</span><br>
+      <a href="https://youtu.be/Xy1VT9iOXlI" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="series">
       <span class="cat-tag">TV Series</span>
       <div class="project-year">2026</div>
       <h3 class="project-title">Abattoir Season 6</h3>
-      <p class="project-company">Mount Zion Film Productions & Flaming Sword Ministries (TX, USA) · Ep. 1–30</p>
-      <span class="project-role">Editor / Colorist</span><br>
+      <p class="project-company">Mount Zion Film Productions, Nigeria</p><span class="project-role">Editor · Colourist · AI VFX Artist</span><br>
       <a href="https://www.youtube.com/results?search_query=Abattoir+Season+6+Mount+Zion" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
@@ -800,8 +925,8 @@ footer {
       <div class="project-year">2026</div>
       <h3 class="project-title">Irubo Eje 2</h3>
       <p class="project-company">Gospel Singact Productions & Acts of Apostles Drama Ministry</p>
-      <span class="project-role">Co-Editor & Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Irubo+Eje+2+Christian+Movie+2026" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Co-Editor & Colourist</span><br>
+      <a href="https://youtu.be/3ZlpRQ3C4fw" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -809,8 +934,8 @@ footer {
       <div class="project-year">2025</div>
       <h3 class="project-title">Bruised Heel</h3>
       <p class="project-company">Manual of Life Faith Ministries</p>
-      <span class="project-role">Chief Editor & Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Bruised+Heel+Gospel+Movie" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Chief Editor & Colourist</span><br>
+      <a href="https://youtu.be/sap7Mh3rvhU" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -818,8 +943,8 @@ footer {
       <div class="project-year">2025</div>
       <h3 class="project-title">Back to Eden</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
-      <span class="project-role">Editor & Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Back+to+Eden+Mount+Zion+Gloria+Bamiloye" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Editor & Colourist</span><br>
+      <a href="https://youtu.be/ZV3JCOIoDG0" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="series">
@@ -827,8 +952,8 @@ footer {
       <div class="project-year">2025</div>
       <h3 class="project-title">Abejoye Season 9</h3>
       <p class="project-company">Mount Zion Film Productions & Flaming Sword Ministries (TX, USA) · Ep. 1–8</p>
-      <span class="project-role">Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Abejoye+Season+9+Episode+One" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Colourist</span><br>
+      <a href="https://youtu.be/JGCc3-nvBkU" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="series">
@@ -836,17 +961,17 @@ footer {
       <div class="project-year">2025</div>
       <h3 class="project-title">Corpers' Lodge</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
-      <span class="project-role">Editor / Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Corpers+Lodge+Mount+Zion" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Editor / Colourist</span><br>
+      <a href="https://youtu.be/E-TwzNri6_Y" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
-    <div class="project-card" data-cat="feature">
-      <span class="cat-tag">Feature</span>
+    <div class="project-card" data-cat="short">
+      <span class="cat-tag">Short Film</span>
       <div class="project-year">2025</div>
       <h3 class="project-title">Intercept</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
-      <span class="project-role">Colorist / Editing Supervisor</span><br>
-      <a href="https://www.youtube.com/results?search_query=Intercept+Mount+Zion+Tolulope+Mike-Bamiloye" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Colourist / Editing Supervisor</span><br>
+      <a href="https://youtu.be/lLnDq0PrgYk" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -854,7 +979,7 @@ footer {
       <div class="project-year">2025</div>
       <h3 class="project-title">Irubo Eje</h3>
       <p class="project-company">Gospel Singact Productions & Acts of Apostles Drama Ministry</p>
-      <span class="project-role">Co-Editor & Colorist</span><br>
+      <span class="project-role">Co-Editor & Colourist</span><br>
       <a href="https://www.youtube.com/results?search_query=Irubo+Eje+Full+Movie+Christian" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
@@ -864,7 +989,7 @@ footer {
       <h3 class="project-title">The Wedding Weekend 2</h3>
       <p class="project-company">Mount Zion Film Productions & Flaming Sword Ministries (TX, USA)</p>
       <span class="project-role">Editor</span><br>
-      <a href="https://www.youtube.com/results?search_query=Wedding+Weekend+Part+2+Mount+Zion+Flaming+Sword" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/1ee_wrBBAYI" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="series">
@@ -872,8 +997,8 @@ footer {
       <div class="project-year">2024</div>
       <h3 class="project-title">Abattoir Season 5</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria · Ep. 1–14</p>
-      <span class="project-role">Editor / Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Abattoir+Season+5+Episode+One+Mount+Zion" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Editor / Colourist</span><br>
+      <a href="https://youtu.be/rPGo6C1kOLU" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -882,7 +1007,7 @@ footer {
       <h3 class="project-title">Enoch</h3>
       <p class="project-company">Mount Zion Film Productions & Solid Rock Foundation (UK) · Biopic of Pastor E.A. Adeboye</p>
       <span class="project-role">Co-Editor</span><br>
-      <a href="https://www.youtube.com/results?search_query=Enoch+Biopic+Pastor+Adeboye+Mount+Zion" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/7TxD3cxUQcc" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -891,7 +1016,7 @@ footer {
       <h3 class="project-title">The Wedding Weekend</h3>
       <p class="project-company">Mount Zion Film Productions & Flaming Sword Ministries (TX, USA)</p>
       <span class="project-role">Editor</span><br>
-      <a href="https://www.youtube.com/results?search_query=Wedding+Weekend+Mount+Zion+Flaming+Sword+latest+movie" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/Q1K2thwKZaw" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -899,8 +1024,8 @@ footer {
       <div class="project-year">2023</div>
       <h3 class="project-title">One Masked Night</h3>
       <p class="project-company">Vision Carriers Int'l, Nigeria</p>
-      <span class="project-role">Editor / Colorist / Sound Design</span><br>
-      <a href="https://www.youtube.com/results?search_query=One+Masked+Night+Vision+Carriers" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Editor / Colourist / Sound Design</span><br>
+      <a href="https://youtu.be/0Ax4mB11lFo" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -908,7 +1033,7 @@ footer {
       <div class="project-year">2023</div>
       <h3 class="project-title">In the Gap</h3>
       <p class="project-company">Grateful Media Productions</p>
-      <span class="project-role">Editor & Colorist</span><br>
+      <span class="project-role">Editor & Colourist</span><br>
       <a href="https://www.youtube.com/results?search_query=In+the+Gap+Full+Movie+Grateful+Media" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
@@ -917,8 +1042,8 @@ footer {
       <div class="project-year">2023</div>
       <h3 class="project-title">My Dream 3</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
-      <span class="project-role">Editor & Colorist</span><br>
-      <a href="https://www.youtube.com/results?search_query=My+Dream+3+Mount+Zion+Film+Productions" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <span class="project-role">Editor & Colourist</span><br>
+      <a href="https://youtu.be/-fSCCBmum4E" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -936,7 +1061,7 @@ footer {
       <h3 class="project-title">Burning Coles</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
       <span class="project-role">Co-Editor</span><br>
-      <a href="https://www.youtube.com/results?search_query=Burning+Coles+Mount+Zion+latest+movie" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/qAg8y-4ZQFU" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="series">
@@ -945,15 +1070,15 @@ footer {
       <h3 class="project-title">Abattoir Season 3</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria · Ep. 1–8</p>
       <span class="project-role">Editor / Post-Production Strategist</span><br>
-      <a href="https://www.youtube.com/results?search_query=Abattoir+Season+3+Episode+One+Mount+Zion" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/SDTc0d_6Xlg" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="event">
       <span class="cat-tag">Event / TV</span>
       <div class="project-year">2024</div>
       <h3 class="project-title">Consciousness of God's Presence</h3>
-      <p class="project-company">Right Now Media (TX, USA)</p>
-      <span class="project-role">Editor</span>
+      <p class="project-company">RightNow Media (TX, USA)</p>
+      <span class="project-role">Editor</span><br><a class="project-link" href="https://app.rightnowmedia.org/en/content/details/914333" target="_blank" rel="noopener">View series ↗</a>
     </div>
 
     <div class="project-card" data-cat="feature">
@@ -962,7 +1087,7 @@ footer {
       <h3 class="project-title">Legion</h3>
       <p class="project-company">Mount Zion Film Productions, Nigeria</p>
       <span class="project-role">Co-Editor</span><br>
-      <a href="https://www.youtube.com/results?search_query=Legion+Mount+Zion+Damilola+Mike-Bamiloye" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/zJFeVvwTsK0" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
     <div class="project-card" data-cat="series">
@@ -970,7 +1095,7 @@ footer {
       <div class="project-year">2021</div>
       <h3 class="project-title">Love in Hell</h3>
       <p class="project-company">Beulah Media Network / Fruit Bearers · Ep. 1–5</p>
-      <span class="project-role">Editor / Sound Design / Colorist / 2nd Unit Camera</span><br>
+      <span class="project-role">Editor / Sound Design / Colourist / 2nd Unit Camera</span><br>
       <a href="https://www.youtube.com/results?search_query=Love+in+Hell+Episode+One+Beulah+Media" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
@@ -979,7 +1104,7 @@ footer {
       <div class="project-year">2020</div>
       <h3 class="project-title">The Bond</h3>
       <p class="project-company">Vision Carriers Int'l, Nigeria</p>
-      <span class="project-role">Editor / Sound Design / Color Grading</span><br>
+      <span class="project-role">Editor / Sound Design / Colour Grading</span><br>
       <a href="https://www.youtube.com/results?search_query=The+Bond+Vision+Carriers" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
@@ -1014,8 +1139,8 @@ footer {
       <span class="cat-tag">Event</span>
       <div class="project-year">2022</div>
       <h3 class="project-title">A Call from God</h3>
-      <p class="project-company">Right Now Media (TX, USA)</p>
-      <span class="project-role">First Cut Editor</span>
+      <p class="project-company">RightNow Media (TX, USA)</p>
+      <span class="project-role">First Cut Editor</span><br><a class="project-link" href="https://www.rightnowmedia.org/promo/af-acallfromgod" target="_blank" rel="noopener">View series ↗</a>
     </div>
 
     <div class="project-card" data-cat="short">
@@ -1024,7 +1149,7 @@ footer {
       <h3 class="project-title">Truth</h3>
       <p class="project-company">Father's Courier Productions, Nigeria</p>
       <span class="project-role">Editor / Post-Production</span><br>
-      <a href="https://www.youtube.com/results?search_query=Truth+Fathers+Courier+Production+OseTemi" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
+      <a href="https://youtu.be/8XLw1KGa_q0" target="_blank" class="project-link">Watch <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9L9 1M9 1H3M9 1V7"/></svg></a>
     </div>
 
   </div>
@@ -1034,25 +1159,28 @@ footer {
 <section id="experience">
   <p class="section-eyebrow">Experience</p>
   <h2 class="section-title">Built from the<br><em>ground up</em></h2>
-  <div class="exp-timeline">
+  <div class="exp-timeline"><div class="exp-item"><div class="exp-dates">2027</div><div><div class="exp-role">Freelance Editor & Quality Control</div><div class="exp-org">Mount Zion Film Productions</div><ul class="exp-bullets"><li>I review edits for continuity, pacing and technical quality before delivery.</li></ul></div></div>
+<div class="exp-item"><div class="exp-dates">2027</div><div><div class="exp-role">Instructor</div><div class="exp-org">Mount Zion Film Academy</div><ul class="exp-bullets"><li>I teach video editing and colour grading through practical film projects.</li></ul></div></div>
+<div class="exp-item"><div class="exp-dates">Since 9 Nov 2026</div><div><div class="exp-role">Freelance Video Editor</div><div class="exp-org">Wedding Weekenders</div><ul class="exp-bullets"><li>I edit wedding films around the vows, speeches and moments shared by each couple.</li></ul></div></div>
+<div class="exp-item"><div class="exp-dates">Since 8 Sep 2026</div><div><div class="exp-role">Video Editor</div><div class="exp-org">DailyFuelUp</div><ul class="exp-bullets"><li>I edit Formula 1 stories, combining race footage, archive material and narration.</li></ul></div></div>
 
     <div class="exp-item">
-      <div class="exp-dates">2021 – Present</div>
+      <div class="exp-dates">2021 – 2026</div>
       <div>
         <div class="exp-role">Chief Editor / Lead Video Editor</div>
         <div class="exp-org">Mount Zion Film Productions — Ibadan, Nigeria</div>
         <ul class="exp-bullets">
-          <li>Directing end-to-end editing on 30+ cinematic and digital productions</li>
-          <li>Supervising colour grading pipelines across feature-length and short-form projects</li>
-          <li>Managing and mentoring a team of junior editors</li>
-          <li>Teaching Video Editing and Colour Grading at Mount Zion Film Academy</li>
-          <li>Building post-production systems that improved team workflow efficiency</li>
+          <li>Directed end-to-end editing on 30+ cinematic and digital productions</li>
+          <li>Supervised colour grading pipelines across feature-length and short-form projects</li>
+          <li>Managed and mentored a team of junior editors</li>
+          <li>Taught Video Editing and Colour Grading at Mount Zion Film Academy</li>
+          <li>Built post-production systems that improved team workflow efficiency</li>
         </ul>
       </div>
     </div>
 
     <div class="exp-item">
-      <div class="exp-dates">2017 – Present</div>
+      <div class="exp-dates">Since 2017</div>
       <div>
         <div class="exp-role">Vice-President / Creative Director</div>
         <div class="exp-org">Father's Courier Ministry — Nigeria</div>
@@ -1079,13 +1207,13 @@ footer {
     </div>
 
     <div class="exp-item">
-      <div class="exp-dates">2017 – Present</div>
+      <div class="exp-dates">Since 2017</div>
       <div>
         <div class="exp-role">Freelance Video Editor</div>
         <div class="exp-org">Various Clients — Nigeria, UK & USA (Remote)</div>
         <ul class="exp-bullets">
-          <li>Ongoing post-production across commercial, ministry, educational, and digital content</li>
-          <li>Clients include Right Now Media (TX, USA), MOMOS (UK), Fog Media (TX, USA)</li>
+          <li>Post-production across commercial, ministry, educational, and digital content</li>
+          <li>Clients include RightNow Media (TX, USA), MOMOS (UK), Fog Media (TX, USA)</li>
           <li>Full project list available on request</li>
         </ul>
       </div>
@@ -1099,7 +1227,9 @@ footer {
   <div style="max-width:1200px; margin:0 auto;">
     <p class="section-eyebrow">Credentials</p>
     <h2 class="section-title">Education &<br><em>Certifications</em></h2>
-    <div class="cred-grid">
+    <div class="cred-grid"><div class="cred-card"><div class="cred-year">Blackmagic Design</div><div class="cred-title">Official DaVinci Resolve Color Certification</div></div>
+<div class="cred-card"><div class="cred-year">Artificial Intelligence</div><div class="cred-title">Hirable AI Master Certification</div></div>
+<div class="cred-card"><div class="cred-year">Faith & Technology</div><div class="cred-title">Kingdom AI Evangelist Certification</div></div>
       <div class="cred-card">
         <div class="cred-year">2026</div>
         <div class="cred-title">AI Filmmaking Certification</div>
@@ -1157,7 +1287,7 @@ footer {
 
 <!-- FOOTER -->
 <footer>
-  <span class="footer-copy">© 2026 Dairo Francis. Film Editor · Colourist · Cinematographer · Ibadan, Nigeria</span>
+  <span class="footer-copy">© 2027 Dairo Francis. Film Editor · Colourist · Cinematographer · Ibadan, Nigeria</span>
   <div class="footer-links">
     <a href="https://www.linkedin.com/in/dairofrancis" target="_blank">LinkedIn</a>
     <a href="https://dairofrancis.my.canva.site/dairofrancis-portfolio" target="_blank">Portfolio</a>
@@ -1166,7 +1296,20 @@ footer {
 </footer>
 
 <script>
-// Filter logic
+document.querySelectorAll('.project-card').forEach(card=>{
+ const a=card.querySelector('a[href^="https://youtu.be/"]');
+ if(!a)return;
+ const id=a.href.split('/').pop();
+ const still=document.createElement('img');
+ still.loading='lazy'; still.alt=''; still.className='still';
+ still.onerror=()=>still.remove();
+ still.onload=()=>{if(still.naturalWidth<=120)still.remove()};
+ still.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
+ const preview=a.cloneNode(false);
+ preview.className='preview'; preview.setAttribute('aria-label','Watch '+card.querySelector('h3').textContent);
+ preview.append(still);card.querySelector('h3').before(preview);
+});
+ // Filter logic
 const filterBtns = document.querySelectorAll('.filter-btn');
 const cards = document.querySelectorAll('.project-card');
 
@@ -1186,6 +1329,7 @@ filterBtns.forEach(btn => {
 });
 
 // Scroll reveal
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -1201,6 +1345,8 @@ document.querySelectorAll('.project-card, .exp-item, .cred-card, .skill-row').fo
   el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
   observer.observe(el);
 });
+}
 </script>
 </body>
 </html>
+
